@@ -1,0 +1,6 @@
+{
+  "name": "DevSprint: The Agile OS for Software Engineering Students",
+  "description": "Sistema operacional ágil para estudantes de Engenharia de Software EAD com ciclo bimestral de 8 semanas, Kanban SoloSprint, gerador CodeBridge, timer GitFocus 40/60 e DevLog técnico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
