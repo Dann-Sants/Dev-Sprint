@@ -25,5 +25,23 @@ Estou no início da minha jornada na programação — ainda não domino nenhuma
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/Dann-Sants/devsprint.git](https://github.com/Dann-Sants/devsprint.git)
-   cd devsprint
+   git clone https://github.com/Dann-Sants/Dev-Sprint.git
+   cd Dev-Sprint
+   ```
+
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+3. Crie o arquivo `.env` a partir do `.env.example` e adicione sua chave da API do Gemini:
+   ```env
+   GEMINI_API_KEY=sua_chave_aqui
+   APP_ACCESS_PIN=seu_pin_opcional
+   ```
+
+4. Inicie o servidor:
+   ```bash
+   npm run dev
+   ```
+   Abra `http://localhost:3000` no navegador.
